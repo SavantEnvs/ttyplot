@@ -1,0 +1,16 @@
+                        .: ttyplot :.
+  ^ 8.0                                                  |
+  x                                                      |
+  x                                                      ||
+  x 3.5                                                | ||
+  x                                                    | ||
+  x                                                    ||||
+  x -1.0                                                |
+  x                  input stream closed                |
+  x
+  x -5.5
+  x
+  x
+  mq>
+     | last=5.0 min=-2.0 max=8.0 avg=3.5
+                    https://github.com/tenox7/ttyplot 1.7.6

@@ -1,0 +1,14 @@
+project: savantenvs/ttyplot
+target: ttyplot-small
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ttyplot-small/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/ttyplot-fuzz
+    afl: true
+    timeout: 5
+    env:
+      TERM: xterm
+      FAKETIME: '1'
+      LINES: '3'
+      COLUMNS: '10'

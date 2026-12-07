@@ -1,0 +1,16 @@
+                        .: ttyplot :.
+  ^ 9.0                                               ⢹   ⣿
+  x                                                   ⢸  ⣶⣿
+  x                                                   ⠈⡇⡄⣿⣿
+  x 6.8                                                ⡇⡇⣿⣿
+  x                                                    ⢹⣧⢿⣿
+  x                                                    ⢸⣿⢸⣿
+  x 4.5                                                ⣼⣿⢸⣿
+  x                  input stream closed               ⣿⣿⢸⣿
+  x                                                   ⢠⣿⣿⢸⣿
+  x 2.2                                               ⢸⣿⣿⣾⣿
+  x                                                   ⣼⣿⣿⣿⣿
+  x                                                   ⣿⣿⣿⣿⣿
+  mqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq>
+     ⣿ last=9.0 min=1.0 max=9.0 avg=4.6
+     ⣿ last=1.0 min=1.0 max=9.0 avg=5.4    x7/ttyplot 1.7.6

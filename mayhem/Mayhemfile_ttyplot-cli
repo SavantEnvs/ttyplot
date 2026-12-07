@@ -1,0 +1,13 @@
+project: savantenvs/ttyplot
+target: ttyplot-cli
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ttyplot-cli/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/ttyplot-cli-fuzz
+    afl: true
+    timeout: 5
+    env:
+      TERM: xterm
+      FAKETIME: '1'
+      LC_ALL: C.UTF-8

@@ -1,0 +1,24 @@
+                                       two
+  ^ 5.0                                                                       |
+  x                                                                           |
+  x                                                                           |
+  x                                                                           |
+  x                                                                          ||
+  x 3.8                                                                      ||
+  x                                                                          ||
+  x                                                                          ||
+  x                                                                         |||
+  x                                                                         |||
+  x 2.5                                                                     |||
+  x                            input stream closed                          |||
+  x                                                                        ||||
+  x                                                                        ||||
+  x                                                                        ||||
+  x 1.2                                                                    ||||
+  x                                                                       |||||
+  x                                                                       |||||
+  x                                                                       |||||
+  x                                                                       |||||
+  mq>
+     | last=5.0 min=1.0 max=5.0 avg=3.0                Thu Jan  1 00:00:00 1970
+       last=1.0 min=1.0 max=5.0 avg=3.0    ps://github.com/tenox7/ttyplot 1.7.6

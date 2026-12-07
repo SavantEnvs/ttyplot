@@ -1,0 +1,11 @@
+# name|COLUMNS|LINES|LC_ALL|ttyplot options|stdin (printf format)
+single|80|24|C|-t title -u unit|1\n2\n3\n9\n4\n
+two|80|24|C|-2 -t two|1 5\n2 4\n3 3\n4 2\n5 1\n
+nan_inf|60|16|C|-t nan|5 NaN 7 inf -inf 1e999 -3 abc 2\n
+scale|60|16|C|-s 20 -m 15 -c X|1\n30\n10\n-4\n12\n
+softmin|60|16|C|-M -10 -E @|3\n-2\n8\n5\n
+braille|60|16|C.UTF-8|-2 -b -f|1 9\n4 6\n7 3\n2 8\n9 1\n
+block|60|16|C.UTF-8|-2 -B|1 9\n4 6\n7 3\n2 8\n9 1\n
+tiny|10|3|C||1\n2\n3\n
+rate|60|16|C|-r -t rate|10\n30\n60\n100\n100\n90\n
+rate2|60|16|C|-2 -r -t rate2|100 200\n150 260\n400 900\n410 950\n500 950\n

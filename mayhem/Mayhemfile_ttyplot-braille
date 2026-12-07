@@ -1,0 +1,13 @@
+project: savantenvs/ttyplot
+target: ttyplot-braille
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ttyplot-braille/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/ttyplot-fuzz -2 -b -f
+    afl: true
+    timeout: 5
+    env:
+      TERM: xterm
+      FAKETIME: '1'
+      LC_ALL: C.UTF-8

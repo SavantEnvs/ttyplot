@@ -1,0 +1,16 @@
+                             nan
+  ^ 7.0                                                 |
+  x                                                     |
+  x                                                    ||
+  x 4.5                                                ||
+  x                                                    ||
+  x                                                    ||
+  x 2.0                                                || |
+  x                  input stream closed               || |
+  x                                                    ||||
+  x -0.5                                                 |
+  x                                                      |
+  x                                                      |
+  mq>
+     | last=2.0 min=-3.0 max=7.0 avg=2.8
+                    https://github.com/tenox7/ttyplot 1.7.6

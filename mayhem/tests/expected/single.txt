@@ -1,0 +1,24 @@
+                                      title
+  ^ 9.0 unit                                                                 |
+  x                                                                          |
+  x                                                                          |
+  x                                                                          |
+  x                                                                          |
+  x 6.8 unit                                                                 |
+  x                                                                          |
+  x                                                                          |
+  x                                                                          |
+  x                                                                          |
+  x 4.5 unit                                                                 |
+  x                            input stream closed                           ||
+  x                                                                          ||
+  x                                                                         |||
+  x                                                                         |||
+  x 2.2 unit                                                                |||
+  x                                                                        ||||
+  x                                                                        ||||
+  x                                                                       |||||
+  x                                                                       |||||
+  mq>
+     | last=4.0 min=1.0 max=9.0 avg=3.8 unit           Thu Jan  1 00:00:00 1970
+                                        https://github.com/tenox7/ttyplot 1.7.6

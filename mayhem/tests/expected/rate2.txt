@@ -1,0 +1,16 @@
+                            rate2
+  ^ 640.0
+  x
+  x
+  x 480.0
+  x
+  x
+  x 320.0
+  x                  input stream closed                |
+  x                                                     |
+  x 160.0                                               |
+  x                                                     | |
+  x                                                    || |
+  mq>
+     | last=90.0 min=0.0 max=250.0 avg=80.0   interval=1s
+       last=0.0 min=0.0 max=640.0 avg=150.0    typlot 1.7.6

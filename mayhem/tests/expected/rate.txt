@@ -1,0 +1,16 @@
+                            rate
+  ^ 40.0                                                |
+  x                                                     |
+  x                                                    ||
+  x 27.5                                               ||
+  x                                                    ||
+  x                                                   |||
+  x 15.0                                              |||
+  x                  input stream closed              |||
+  x                                                   |||
+  x 2.5                                               |||
+  x                                                  ||||||
+  x                                                       |
+  mq>
+     | last=-10.0 min=-10.0 max=40.0 avg=13.3   interval=1s
+                    https://github.com/tenox7/ttyplot 1.7.6

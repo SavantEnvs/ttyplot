@@ -1,0 +1,12 @@
+project: savantenvs/ttyplot
+target: ttyplot-rate
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ttyplot-rate/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/ttyplot-fuzz -2 -r
+    afl: true
+    timeout: 5
+    env:
+      TERM: xterm
+      FAKETIME: '1'
